@@ -57,7 +57,7 @@ jobs:
       - name: Load the pinned gov/cicd release
         shell: bash
         env:
-          CICD_RELEASE_SHA256: "b27d8e199345a166f2eed18247acf463b89ae7aa3782495ed9bf8c52e57ba73d"
+          CICD_RELEASE_SHA256: "485eb834957f1f6498e26d789bfe715a847af22b1e3a851b0daff7e61561bb57"
         run: |
           set -euo pipefail
           archive="/opt/holonic-cicd/releases/${CICD_RELEASE_SHA256}/github-shared-v2-action.tar"
